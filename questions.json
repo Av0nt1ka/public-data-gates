@@ -1,0 +1,89 @@
+[
+ {
+  "id": "data",
+  "label": "What data is collected?",
+  "multi": true,
+  "options": {
+   "contact": "Name and contact details",
+   "identity": "Government ID numbers",
+   "health": "Health",
+   "financial": "Financial or income",
+   "location": "Location",
+   "children": "Data about under-18s"
+  }
+ },
+ {
+  "id": "personal",
+  "label": "Can individuals be identified?",
+  "options": {
+   "yes": "Yes",
+   "anonymised": "No, it's anonymised",
+   "no": "No, never about individuals",
+   "unsure": "Not sure"
+  }
+ },
+ {
+  "id": "source",
+  "label": "Where does it come from?",
+  "options": {
+   "citizens": "Collected from citizens",
+   "other_gov": "Another government database",
+   "public": "Publicly available sources"
+  }
+ },
+ {
+  "id": "purpose",
+  "label": "What's the purpose?",
+  "options": {
+   "benefit": "Deliver a subsidy, benefit, service or licence",
+   "function": "Another statutory function",
+   "ai_training": "Train a general-purpose AI model",
+   "research": "Research or statistics"
+  }
+ },
+ {
+  "id": "basis",
+  "label": "Which basis do you rely on?",
+  "options": {
+   "consent": "Consent",
+   "s7b": "Benefit or service (s.7(b))",
+   "s7c": "State function (s.7(c))",
+   "unsure": "Not sure"
+  }
+ },
+ {
+  "id": "decisions",
+  "label": "Will outputs affect decisions about individuals?",
+  "options": {
+   "yes": "Yes",
+   "no": "No"
+  }
+ },
+ {
+  "id": "sharing",
+  "label": "Proposed sharing",
+  "options": {
+   "none": "Stays in the department",
+   "department": "Another department",
+   "vendor": "Private vendor working for us",
+   "fiduciary": "A body using it for its own purposes",
+   "abroad": "Stored or processed outside India"
+  }
+ },
+ {
+  "id": "retention",
+  "label": "Retention",
+  "options": {
+   "fixed": "Fixed period with deletion",
+   "indefinite": "Indefinite"
+  }
+ },
+ {
+  "id": "access",
+  "label": "Access",
+  "options": {
+   "role": "Named roles only",
+   "broad": "Broad departmental access"
+  }
+ }
+]

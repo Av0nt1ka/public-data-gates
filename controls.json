@@ -1,0 +1,767 @@
+[
+ {
+  "id": "c01",
+  "domain": "Governance",
+  "question": "Is it written down who the data fiduciary is, and who only processes on its behalf?",
+  "cite": "Act ss.2, 8(1)",
+  "fix": "Record roles for every body that touches the data.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c02",
+  "domain": "Governance",
+  "question": "Are technical and organisational measures in place so the Act is actually followed (named owner, policy, review)?",
+  "cite": "Act s.8(4)",
+  "fix": "Name an accountable officer and set a review cycle.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c03",
+  "domain": "Governance",
+  "question": "Is a contact person for data questions published?",
+  "cite": "Act s.8(9); Rule 9",
+  "fix": "Publish a monitored contact on the website and in notices.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c04",
+  "domain": "Governance",
+  "question": "Is there a current inventory of the personal data, fields and systems involved?",
+  "cite": "",
+  "fix": "Build a field-level data inventory.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c05",
+  "domain": "Governance",
+  "question": "Has someone assessed the privacy impact before launch, with power to stop it?",
+  "cite": "Mandatory only for notified Significant Data Fiduciaries (Act s.10; Rule 13)",
+  "fix": "Run and sign off an impact assessment.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c06",
+  "domain": "Governance",
+  "question": "Are staff who handle this data trained on it?",
+  "cite": "",
+  "fix": "Train by role and keep attendance records.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c07",
+  "domain": "Lawful basis and purpose",
+  "question": "Is a lawful basis recorded for each purpose?",
+  "cite": "Act ss.4, 6, 7",
+  "fix": "Create a basis register: purpose, fields, clause.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c08",
+  "domain": "Lawful basis and purpose",
+  "question": "Does the processing meet every Second Schedule standard?",
+  "cite": "Act s.7(b); Rule 5; Second Schedule",
+  "fix": "Check each standard and record the evidence.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7b"
+   ]
+  }
+ },
+ {
+  "id": "c09",
+  "domain": "Lawful basis and purpose",
+  "question": "Is the specific statutory function, and the law conferring it, identified?",
+  "cite": "Act s.7(c)",
+  "fix": "Map each processing step to a section of a law.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7c"
+   ]
+  }
+ },
+ {
+  "id": "c10",
+  "domain": "Lawful basis and purpose",
+  "question": "If relying on the research exemption, are the Second Schedule standards met and no individual decisions taken?",
+  "cite": "Act s.17(2)(b); Rule 16",
+  "fix": "Separate research from operations or drop the exemption.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "purpose": [
+    "research"
+   ]
+  }
+ },
+ {
+  "id": "c11",
+  "domain": "Lawful basis and purpose",
+  "question": "Is each new use checked against the purpose the data was collected for?",
+  "cite": "",
+  "fix": "Add a written compatibility check before any reuse.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c12",
+  "domain": "Notice and consent",
+  "question": "Does the notice list the data, the purpose, how to exercise rights and how to complain to the Board?",
+  "cite": "Act s.5(1); Rule 3",
+  "fix": "Rewrite the notice as a standalone, itemised one.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "id": "c13",
+  "domain": "Notice and consent",
+  "question": "Is consent free, specific, informed and given by a clear affirmative action, limited to necessary data?",
+  "cite": "Act s.6(1)",
+  "fix": "Unbundle consent and remove pre-ticked boxes.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "id": "c14",
+  "domain": "Notice and consent",
+  "question": "Is the notice available in English or any Eighth Schedule language?",
+  "cite": "Act ss.5(3), 6(3)",
+  "fix": "Translate and test with real users.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "id": "c15",
+  "domain": "Notice and consent",
+  "question": "Is withdrawing consent as easy as giving it?",
+  "cite": "Act s.6(4)-(6)",
+  "fix": "Add a withdrawal route that also reaches processors.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "id": "c16",
+  "domain": "Notice and consent",
+  "question": "Could you prove, for any one person, that notice was given and consent obtained?",
+  "cite": "Act s.6(10)",
+  "fix": "Keep time-stamped consent records with notice versions.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "id": "c17",
+  "domain": "Notice and consent",
+  "question": "Have people whose consent predates commencement been sent a notice, or is it planned?",
+  "cite": "Act s.5(2)",
+  "fix": "Plan a legacy notice campaign.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "id": "c18",
+  "domain": "Children",
+  "question": "Is verifiable parental consent obtained, or a Fourth Schedule exemption documented with its conditions met?",
+  "cite": "Act s.9(1), 9(4); Rules 10, 12; Fourth Schedule",
+  "fix": "Design parent verification or document the exemption.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "data": [
+    "children"
+   ]
+  }
+ },
+ {
+  "id": "c19",
+  "domain": "Children",
+  "question": "Have you ruled out processing likely to harm a child's wellbeing?",
+  "cite": "Act s.9(2)",
+  "fix": "Do a child-specific harm review.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "data": [
+    "children"
+   ]
+  }
+ },
+ {
+  "id": "c20",
+  "domain": "Children",
+  "question": "Is there no tracking, behavioural monitoring or targeted advertising of children, unless exempt?",
+  "cite": "Act s.9(3), 9(4)",
+  "fix": "Switch off tracking or document the exemption.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "data": [
+    "children"
+   ]
+  }
+ },
+ {
+  "id": "c21",
+  "domain": "Data quality and minimisation",
+  "question": "Are completeness, accuracy and consistency ensured where data drives a decision or is disclosed?",
+  "cite": "Act s.8(3)",
+  "fix": "Add validation, reconciliation and an error log.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "decisions": [
+    "yes"
+   ]
+  }
+ },
+ {
+  "id": "c22",
+  "domain": "Data quality and minimisation",
+  "question": "Has every field been justified as necessary for the purpose?",
+  "cite": "",
+  "fix": "Drop or mask fields you can't justify.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c23",
+  "domain": "Security",
+  "question": "Is data protected by encryption, obfuscation, masking or tokens?",
+  "cite": "Act s.8(5); Rule 6(1)",
+  "fix": "Encrypt at rest and in transit; mask identifiers.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c24",
+  "domain": "Security",
+  "question": "Is access to systems controlled, down to named roles?",
+  "cite": "Rule 6(1)",
+  "fix": "Move to role-based access and review it quarterly.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c25",
+  "domain": "Security",
+  "question": "Are access logs kept, monitored and reviewed?",
+  "cite": "Rule 6(1)",
+  "fix": "Turn on logging and assign a reviewer.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c26",
+  "domain": "Security",
+  "question": "Do backups and continuity measures exist, and has a restore been tested?",
+  "cite": "Rule 6(1)",
+  "fix": "Set backup schedules and test restores.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c27",
+  "domain": "Security",
+  "question": "Are logs and related data kept for at least one year?",
+  "cite": "Rules 6(1), 8(3)",
+  "fix": "Fix the log retention setting.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c28",
+  "domain": "Breach response",
+  "question": "Can you tell affected people and the Board about a breach without delay?",
+  "cite": "Act s.8(6); Rule 7",
+  "fix": "Write an incident plan with names and templates.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c29",
+  "domain": "Breach response",
+  "question": "Can you send the Board the detailed breach report within 72 hours?",
+  "cite": "Rule 7(2)",
+  "fix": "Pre-draft the report and define evidence collection.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c30",
+  "domain": "Breach response",
+  "question": "Has the breach plan been rehearsed in the last year?",
+  "cite": "",
+  "fix": "Run a tabletop drill, vendor included.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c31",
+  "domain": "Vendors and sharing",
+  "question": "Is every processor engaged under a valid contract with security safeguards?",
+  "cite": "Act s.8(2); Rule 6(1)",
+  "fix": "Sign processing agreements before sharing data.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "sharing": [
+    "vendor",
+    "abroad"
+   ]
+  }
+ },
+ {
+  "id": "c32",
+  "domain": "Vendors and sharing",
+  "question": "Does the contract bar the vendor from reusing the data or training models on it?",
+  "cite": "",
+  "fix": "Add no-reuse, deletion and audit clauses.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "sharing": [
+    "vendor",
+    "abroad"
+   ]
+  }
+ },
+ {
+  "id": "c33",
+  "domain": "Vendors and sharing",
+  "question": "Is there a written sharing agreement stating purpose, fields, retention and responsibility?",
+  "cite": "",
+  "fix": "Sign a data sharing agreement.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "sharing": [
+    "department",
+    "fiduciary"
+   ]
+  }
+ },
+ {
+  "id": "c34",
+  "domain": "Vendors and sharing",
+  "question": "Have transfer restrictions under the Act, Rules and sector law been checked?",
+  "cite": "Act s.16; Rule 15",
+  "fix": "Map data locations and check current notifications.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "sharing": [
+    "abroad"
+   ]
+  }
+ },
+ {
+  "id": "c35",
+  "domain": "Rights and grievances",
+  "question": "Is there a grievance route with a published response period of 90 days or less?",
+  "cite": "Act ss.8(10), 13; Rule 14",
+  "fix": "Publish the route and track response times.",
+  "law": true,
+  "critical": true,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c36",
+  "domain": "Rights and grievances",
+  "question": "Can people get a summary of their data and have it corrected or completed?",
+  "cite": "Act ss.11, 12; Rule 14",
+  "fix": "Build a request and identity check process.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent",
+    "s7a"
+   ]
+  }
+ },
+ {
+  "id": "c37",
+  "domain": "Rights and grievances",
+  "question": "Can a wrongly excluded person see and fix their record, even where the Act may not require it?",
+  "cite": "",
+  "fix": "Offer a correction route and hold adverse action meanwhile.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7b",
+    "s7c"
+   ]
+  }
+ },
+ {
+  "id": "c38",
+  "domain": "Rights and grievances",
+  "question": "Can people nominate someone to exercise their rights on death or incapacity?",
+  "cite": "Act s.14; Rule 14",
+  "fix": "Add a nomination option.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c39",
+  "domain": "Retention",
+  "question": "Is there a retention schedule with deletion dates?",
+  "cite": "Note: s.17(4) lifts the s.8(7) erasure duty for the State. Other law and Second Schedule standards may still limit retention.",
+  "fix": "Set periods per category and automate deletion.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "id": "c40",
+  "domain": "Retention",
+  "question": "Is data kept only as long as the purpose or another law needs it?",
+  "cite": "Second Schedule",
+  "fix": "Justify the period in writing.",
+  "law": true,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7b"
+   ]
+  }
+ },
+ {
+  "id": "c41",
+  "domain": "AI and automated decisions",
+  "question": "Can a person with real authority overrule the system before harm is done?",
+  "cite": "",
+  "fix": "Require human review for adverse outcomes.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "decisions": [
+    "yes"
+   ]
+  }
+ },
+ {
+  "id": "c42",
+  "domain": "AI and automated decisions",
+  "question": "Are affected people told a system was used and how to appeal?",
+  "cite": "",
+  "fix": "Add a plain-language notice and appeal route.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "decisions": [
+    "yes"
+   ]
+  }
+ },
+ {
+  "id": "c43",
+  "domain": "AI and automated decisions",
+  "question": "Are error rates tested across groups such as gender, caste category, district and disability?",
+  "cite": "",
+  "fix": "Test before launch and on a schedule; set a stop threshold.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "decisions": [
+    "yes"
+   ]
+  }
+ },
+ {
+  "id": "c44",
+  "domain": "AI and automated decisions",
+  "question": "Is training data minimised, pseudonymised and documented?",
+  "cite": "",
+  "fix": "Document datasets and strip direct identifiers.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "purpose": [
+    "ai_training"
+   ]
+  }
+ },
+ {
+  "id": "an1",
+  "domain": "Anonymisation claim",
+  "question": "Has re-identification risk been tested, including linking with other datasets?",
+  "cite": "",
+  "fix": "Run and document a re-identification test.",
+  "law": false,
+  "critical": true,
+  "when": {
+   "personal": [
+    "anonymised"
+   ]
+  }
+ },
+ {
+  "id": "an2",
+  "domain": "Anonymisation claim",
+  "question": "Are recipients barred from trying to re-identify people, and are small groups suppressed?",
+  "cite": "",
+  "fix": "Add a no re-identification clause and suppress small cells.",
+  "law": false,
+  "critical": false,
+  "when": {
+   "personal": [
+    "anonymised"
+   ]
+  }
+ }
+]

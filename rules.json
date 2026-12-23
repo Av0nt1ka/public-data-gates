@@ -1,0 +1,548 @@
+[
+ {
+  "kind": "Needs legal review",
+  "title": "Is this personal data at all?",
+  "text": "You're unsure. Treat it as personal until someone can show individuals can't be identified, including by linking datasets.",
+  "cite": "Act s.2(t)",
+  "when": {
+   "personal": [
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Anonymisation claim",
+  "text": "The Act covers data about identifiable individuals. Test whether re-identification is realistically possible before relying on this.",
+  "cite": "Act s.2(t)",
+  "when": {
+   "personal": [
+    "anonymised"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Publicly available data exclusion",
+  "text": "The Act excludes data made public by the person themselves, or by someone legally obliged to publish it. Check every source meets that. 'It was online' isn't enough.",
+  "cite": "Act s.3(c)(ii)",
+  "when": {
+   "source": [
+    "public"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "A lawful basis is required",
+  "text": "Personal data may be processed only for a lawful purpose, with consent or a listed legitimate use.",
+  "cite": "Act s.4",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "No clear lawful basis",
+  "text": "Don't start processing until you can name the clause you rely on.",
+  "cite": "Act ss.4, 6, 7",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Notice and valid consent",
+  "text": "Consent needs a notice and must be free, specific, informed, unconditional and unambiguous, limited to what's necessary, and as easy to withdraw as to give.",
+  "cite": "Act ss.5, 6; Rule 3",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Is consent really free?",
+  "text": "People who need a benefit may not feel able to refuse a government department. Check whether another basis fits better.",
+  "cite": "Act s.6(1)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ],
+   "purpose": [
+    "benefit"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "State processing standards for benefits and services",
+  "text": "Relying on s.7(b) means following the Second Schedule: purpose and necessity limits, reasonable accuracy, limited retention, security, a contact point and accountability.",
+  "cite": "Act s.7(b); Rule 5; Second Schedule",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7b"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Check the s.7(b) conditions",
+  "text": "It applies where the person earlier consented to State processing for a benefit or service, or the data sits in a notified government database. Confirm which.",
+  "cite": "Act s.7(b)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7b"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Identify the statutory function",
+  "text": "s.7(c) covers State functions under law, or sovereignty and security. Name the provision. A general wish to 'use AI' isn't a function.",
+  "cite": "Act s.7(c)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7c"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Purpose may have drifted",
+  "text": "Training an AI model is often a new purpose. Check the original basis actually covers it.",
+  "cite": "Act ss.4, 6(1), 7",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "purpose": [
+    "ai_training"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Research or statistics exemption",
+  "text": "The Act doesn't apply to research, archiving or statistics only if no decision about a specific person follows AND the prescribed standards are met.",
+  "cite": "Act s.17(2)(b); Rule 16; Second Schedule",
+  "when": {
+   "purpose": [
+    "research"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Research claim conflicts with individual decisions",
+  "text": "You've said the system affects decisions about people. The research exemption won't cover that.",
+  "cite": "Act s.17(2)(b)",
+  "when": {
+   "purpose": [
+    "research"
+   ],
+   "decisions": [
+    "yes"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Accuracy and completeness",
+  "text": "Where data is used for a decision affecting someone, or disclosed to another data fiduciary, make sure it's complete, accurate and consistent.",
+  "cite": "Act s.8(3)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "decisions": [
+    "yes"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Accuracy when disclosing",
+  "text": "Disclosure to another data fiduciary triggers the same accuracy duty.",
+  "cite": "Act s.8(3)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "sharing": [
+    "fiduciary",
+    "department"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Processor contract",
+  "text": "A vendor may process for you only under a valid contract. You stay responsible.",
+  "cite": "Act s.8(1), 8(2); Rule 6",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "sharing": [
+    "vendor"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Who decides purpose and means?",
+  "text": "If the other body uses the data for its own ends, it's a fiduciary in its own right and needs its own lawful basis.",
+  "cite": "Act s.2(i), s.4",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "sharing": [
+    "fiduciary",
+    "department"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Cross-border transfer",
+  "text": "The Centre can restrict transfers to notified countries, and stricter sector laws still apply. Check both.",
+  "cite": "Act s.16; Rules 13, 15",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "sharing": [
+    "abroad"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Reasonable security safeguards",
+  "text": "Encryption or masking, access control, logs and monitoring, backups, processor clauses. Penalty can reach Rs 250 crore.",
+  "cite": "Act s.8(5); Rule 6",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Breach notification",
+  "text": "Tell affected people and the Data Protection Board without delay; give the Board detail within 72 hours unless it allows longer.",
+  "cite": "Act s.8(6); Rule 7",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Keep logs for at least a year",
+  "text": "Personal data, traffic data and processing logs must be kept for a minimum of one year for listed purposes.",
+  "cite": "Rules 6(1)(e), 8(3)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Indefinite retention",
+  "text": "State bodies are relieved of the s.8(7) erasure duty, but Second Schedule standards (where they apply) still limit retention. Justify this.",
+  "cite": "Act s.17(4); Second Schedule",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "retention": [
+    "indefinite"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Broad access",
+  "text": "Hard to square with access control as a safeguard.",
+  "cite": "Rule 6(1)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "access": [
+    "broad"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Children's data",
+  "text": "Verifiable parental consent, and no tracking, behavioural monitoring or targeted ads, subject to prescribed exemptions.",
+  "cite": "Act s.9; Rules 10-12; Fourth Schedule",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "data": [
+    "children"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Do children's exemptions apply?",
+  "text": "Some State functions and benefits are exempted on conditions. Don't assume yours is.",
+  "cite": "Rule 12; Fourth Schedule",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "data": [
+    "children"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Sector rules for this data",
+  "text": "DPDP isn't the whole picture for ID numbers, health or financial data. Check Aadhaar law and sector regulators.",
+  "cite": "Act s.38",
+  "when": {
+   "data": [
+    "identity",
+    "health",
+    "financial"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Has the department been exempted or designated?",
+  "text": "Check current notifications: s.17(2)(a) exemption, or Significant Data Fiduciary designation (which adds audits and impact assessments).",
+  "cite": "Act ss.10, 17(2)(a)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Proposed safeguard (not law)",
+  "title": "Do a data protection impact assessment anyway",
+  "text": "The Act requires one only of Significant Data Fiduciaries. For AI on citizen data, do it regardless.",
+  "cite": "",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Proposed safeguard (not law)",
+  "title": "Human review and appeal",
+  "text": "Let a named officer review any adverse automated output, and tell the person how to challenge it.",
+  "cite": "",
+  "when": {
+   "decisions": [
+    "yes"
+   ]
+  }
+ },
+ {
+  "kind": "Proposed safeguard (not law)",
+  "title": "Test for unequal error rates",
+  "text": "Compare errors across gender, district, language and other relevant groups before and after launch.",
+  "cite": "",
+  "when": {
+   "decisions": [
+    "yes"
+   ]
+  }
+ },
+ {
+  "kind": "Proposed safeguard (not law)",
+  "title": "Minimise and pseudonymise",
+  "text": "Drop fields the model doesn't need. Separate identifiers from training data.",
+  "cite": "",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Proposed safeguard (not law)",
+  "title": "Publish a plain-language register entry",
+  "text": "Say what the system does, which data it uses, who built it and who to complain to.",
+  "cite": "",
+  "when": {}
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Grievance redressal",
+  "text": "Give people a readily available grievance route and publish a response period of 90 days or less. They must use it before going to the Board.",
+  "cite": "Act ss.8(10), 13; Rule 14",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Access, correction and erasure rights",
+  "text": "These attach to consent and s.7(a). Be ready to give a summary of data and sharing, and to correct it. The s.8(7) and s.12(3) erasure duties don't apply to the State.",
+  "cite": "Act ss.11, 12, 17(4)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent",
+    "s7a"
+   ]
+  }
+ },
+ {
+  "kind": "Needs legal review",
+  "title": "Statutory access and correction rights may not apply",
+  "text": "ss.11 and 12 refer to consent and s.7(a), not s.7(b) or (c). Check other law and scheme rules before telling citizens what they can ask for.",
+  "cite": "Act ss.11(1), 12(1)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7b",
+    "s7c"
+   ]
+  }
+ },
+ {
+  "kind": "Proposed safeguard (not law)",
+  "title": "Offer access and correction anyway",
+  "text": "Someone wrongly excluded from a benefit needs to see and fix the record, whatever the legal basis.",
+  "cite": "",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "s7b",
+    "s7c"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Withdrawal of consent",
+  "text": "Withdrawing must be as easy as giving. Then stop processing, and make processors stop, unless law requires or authorises it.",
+  "cite": "Act s.6(4)-(6)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "You carry the burden of proof",
+  "text": "If consent is disputed, the fiduciary has to show that notice was given and consent obtained.",
+  "cite": "Act s.6(10)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Consent collected before commencement",
+  "text": "Send notice as soon as reasonably practicable. Processing may continue until consent is withdrawn.",
+  "cite": "Act s.5(2)",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ],
+   "basis": [
+    "consent"
+   ]
+  }
+ },
+ {
+  "kind": "Legal requirement",
+  "title": "Publish a contact person",
+  "text": "Publish who can answer questions about processing.",
+  "cite": "Act s.8(9); Rule 9",
+  "when": {
+   "personal": [
+    "yes",
+    "unsure"
+   ]
+  }
+ }
+]

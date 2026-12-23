@@ -1,0 +1,376 @@
+{
+ "Is this personal data at all?": {
+  "ask": [
+   "Can anyone be singled out by combining fields?",
+   "Who holds the linking keys?"
+  ],
+  "evidence": [
+   "Identifiability assessment"
+  ],
+  "penalty": ""
+ },
+ "Anonymisation claim": {
+  "ask": [
+   "Who could re-identify, and with what other data?",
+   "Are small groups suppressed?"
+  ],
+  "evidence": [
+   "Anonymisation method and re-identification test"
+  ],
+  "penalty": ""
+ },
+ "Publicly available data exclusion": {
+  "ask": [
+   "Who made it public, and were they the person or legally bound to?"
+  ],
+  "evidence": [
+   "Source-by-source provenance log"
+  ],
+  "penalty": ""
+ },
+ "A lawful basis is required": {
+  "ask": [
+   "Which clause, for which field, for which purpose?"
+  ],
+  "evidence": [
+   "Basis register"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "No clear lawful basis": {
+  "ask": [
+   "What would we tell a citizen who asked why we have this?"
+  ],
+  "evidence": [
+   "Written legal opinion"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Notice and valid consent": {
+  "ask": [
+   "Does the notice itemise data and purpose?",
+   "Is it offered in English or an Eighth Schedule language?"
+  ],
+  "evidence": [
+   "Notice versions",
+   "Consent logs"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Is consent really free?": {
+  "ask": [
+   "What happens to someone who says no?"
+  ],
+  "evidence": [
+   "Alternative route for people who refuse"
+  ],
+  "penalty": ""
+ },
+ "State processing standards for benefits and services": {
+  "ask": [
+   "Is every field needed for this benefit?",
+   "Has the person been told, with a contact?"
+  ],
+  "evidence": [
+   "Second Schedule checklist"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Check the s.7(b) conditions": {
+  "ask": [
+   "Was there earlier consent, or which notified database is it?"
+  ],
+  "evidence": [
+   "Consent record or notification reference"
+  ],
+  "penalty": ""
+ },
+ "Identify the statutory function": {
+  "ask": [
+   "Which Act or rule, and which section?"
+  ],
+  "evidence": [
+   "Function-to-processing map"
+  ],
+  "penalty": ""
+ },
+ "Purpose may have drifted": {
+  "ask": [
+   "Would the citizen expect this use?",
+   "Can a narrower model or synthetic data do the job?"
+  ],
+  "evidence": [
+   "Compatibility note"
+  ],
+  "penalty": ""
+ },
+ "Research or statistics exemption": {
+  "ask": [
+   "Can any output flow back to a named person?"
+  ],
+  "evidence": [
+   "Separation controls between research and operations"
+  ],
+  "penalty": ""
+ },
+ "Research claim conflicts with individual decisions": {
+  "ask": [
+   "Which outputs touch individuals?"
+  ],
+  "evidence": [
+   "Redrawn purpose statement"
+  ],
+  "penalty": ""
+ },
+ "Accuracy and completeness": {
+  "ask": [
+   "How stale can a record be?",
+   "Who fixes a mismatch across databases?"
+  ],
+  "evidence": [
+   "Data quality checks",
+   "Error log"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Accuracy when disclosing": {
+  "ask": [
+   "What do we verify before sending?"
+  ],
+  "evidence": [
+   "Pre-transfer checks"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Processor contract": {
+  "ask": [
+   "Can the vendor reuse data or train on it?",
+   "Sub-processors? Deletion and audit rights?"
+  ],
+  "evidence": [
+   "Signed data processing agreement"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Who decides purpose and means?": {
+  "ask": [
+   "Who chose the fields and the use?"
+  ],
+  "evidence": [
+   "Role allocation and data sharing agreement"
+  ],
+  "penalty": ""
+ },
+ "Cross-border transfer": {
+  "ask": [
+   "Where do backups, support staff and model APIs sit?"
+  ],
+  "evidence": [
+   "Data location map"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Reasonable security safeguards": {
+  "ask": [
+   "Who can export the whole dataset?",
+   "When did we last test restore?"
+  ],
+  "evidence": [
+   "Access reviews",
+   "Logs",
+   "Backup tests"
+  ],
+  "penalty": "Up to Rs 250 crore"
+ },
+ "Breach notification": {
+  "ask": [
+   "Who decides it's a breach at 2 am?",
+   "Does the vendor's contract make them tell us fast enough?"
+  ],
+  "evidence": [
+   "Incident runbook and drill record"
+  ],
+  "penalty": "Up to Rs 200 crore"
+ },
+ "Keep logs for at least a year": {
+  "ask": [
+   "Can we reconstruct who saw a record?"
+  ],
+  "evidence": [
+   "Retention schedule"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Grievance redressal": {
+  "ask": [
+   "Can someone without a smartphone complain?"
+  ],
+  "evidence": [
+   "Grievance register and response times"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Access, correction and erasure rights": {
+  "ask": [
+   "How do we verify the requester without collecting more data?"
+  ],
+  "evidence": [
+   "Request log"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Statutory access and correction rights may not apply": {
+  "ask": [
+   "Does RTI, scheme law or a citizen charter give a route?"
+  ],
+  "evidence": [
+   "Legal note on available remedies"
+  ],
+  "penalty": ""
+ },
+ "Offer access and correction anyway": {
+  "ask": [
+   "How long does a fix take, and is the benefit held meanwhile?"
+  ],
+  "evidence": [
+   "Correction procedure"
+  ],
+  "penalty": ""
+ },
+ "Withdrawal of consent": {
+  "ask": [
+   "Does withdrawal reach vendors and training sets?"
+  ],
+  "evidence": [
+   "Withdrawal workflow test"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "You carry the burden of proof": {
+  "ask": [
+   "Could we produce one person's consent today?"
+  ],
+  "evidence": [
+   "Time-stamped consent records"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Consent collected before commencement": {
+  "ask": [
+   "Which old records rest on consent?"
+  ],
+  "evidence": [
+   "Legacy notice campaign record"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Publish a contact person": {
+  "ask": [
+   "Is the contact monitored?"
+  ],
+  "evidence": [
+   "Published page"
+  ],
+  "penalty": "Up to Rs 50 crore (any other breach)"
+ },
+ "Indefinite retention": {
+  "ask": [
+   "What breaks if we delete after three years?"
+  ],
+  "evidence": [
+   "Written justification and review date"
+  ],
+  "penalty": ""
+ },
+ "Broad access": {
+  "ask": [
+   "Which roles truly need row-level data?"
+  ],
+  "evidence": [
+   "Role matrix"
+  ],
+  "penalty": "Up to Rs 250 crore (safeguards)"
+ },
+ "Children's data": {
+  "ask": [
+   "How do we know the age and verify the parent?"
+  ],
+  "evidence": [
+   "Consent verification design"
+  ],
+  "penalty": "Up to Rs 200 crore"
+ },
+ "Do children's exemptions apply?": {
+  "ask": [
+   "Which Fourth Schedule entry, and are its conditions met?"
+  ],
+  "evidence": [
+   "Exemption note"
+  ],
+  "penalty": ""
+ },
+ "Sector rules for this data": {
+  "ask": [
+   "Which regulator or statute is stricter?"
+  ],
+  "evidence": [
+   "Sector law map"
+  ],
+  "penalty": ""
+ },
+ "Has the department been exempted or designated?": {
+  "ask": [
+   "What has been notified as of today?"
+  ],
+  "evidence": [
+   "Dated notification search"
+  ],
+  "penalty": "SDF duties: up to Rs 150 crore"
+ },
+ "Do a data protection impact assessment anyway": {
+  "ask": [
+   "Who can stop the project on the findings?"
+  ],
+  "evidence": [
+   "Signed assessment"
+  ],
+  "penalty": ""
+ },
+ "Human review and appeal": {
+  "ask": [
+   "Does the reviewer have time and authority to overrule?"
+  ],
+  "evidence": [
+   "Override rate",
+   "Appeal log"
+  ],
+  "penalty": ""
+ },
+ "Test for unequal error rates": {
+  "ask": [
+   "What gap would make us pause?"
+  ],
+  "evidence": [
+   "Test results by group"
+  ],
+  "penalty": ""
+ },
+ "Minimise and pseudonymise": {
+  "ask": [
+   "What happens if we drop this field?"
+  ],
+  "evidence": [
+   "Field-by-field justification"
+  ],
+  "penalty": ""
+ },
+ "Publish a plain-language register entry": {
+  "ask": [
+   "Would a citizen understand it?"
+  ],
+  "evidence": [
+   "Public register page"
+  ],
+  "penalty": ""
+ }
+}

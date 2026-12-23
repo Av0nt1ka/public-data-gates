@@ -1,0 +1,46 @@
+{
+ "Blank": {},
+ "Pension eligibility screening": {
+  "data": [
+   "contact",
+   "identity",
+   "financial"
+  ],
+  "personal": "yes",
+  "source": "other_gov",
+  "purpose": "benefit",
+  "basis": "s7b",
+  "decisions": "yes",
+  "sharing": "vendor",
+  "retention": "indefinite",
+  "access": "broad"
+ },
+ "School dropout early warning": {
+  "data": [
+   "contact",
+   "children",
+   "location"
+  ],
+  "personal": "yes",
+  "source": "other_gov",
+  "purpose": "function",
+  "basis": "s7c",
+  "decisions": "yes",
+  "sharing": "department",
+  "retention": "fixed",
+  "access": "role"
+ },
+ "Health research dataset": {
+  "data": [
+   "health"
+  ],
+  "personal": "anonymised",
+  "source": "other_gov",
+  "purpose": "research",
+  "basis": "unsure",
+  "decisions": "no",
+  "sharing": "fiduciary",
+  "retention": "fixed",
+  "access": "role"
+ }
+}
